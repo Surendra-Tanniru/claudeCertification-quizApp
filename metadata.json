@@ -1,0 +1,6 @@
+{
+  "name": "Claude Certification Prep",
+  "description": "Production-ready Claude Certification Quiz App & Question Bank Generator with exam simulation, domain practice, and JSON export for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
